@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎯 Танковая Битва</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="gameContainer">
+    <canvas id="game"></canvas>
+
+    <div id="hud">
+      <div>❤️ HP танка</div>
+      <div class="bar"><div id="hpFill" style="width:100%"></div></div>
+      <div style="margin-top:10px;">💣 Перезарядка</div>
+      <div class="bar"><div id="reloadFill" style="width:100%"></div></div>
+    </div>
+
+    <div id="score">
+      <div>Счёт: <span class="num" id="scoreNum">0</span></div>
+      <div style="font-size:13px;color:#aaa;">
+        Уничтожено: <span id="killsNum">0</span>
+      </div>
+    </div>
+
+    <canvas id="minimap" width="180" height="180"></canvas>
+
+    <div id="overlay">
+      <h1>🎯 ТАНКОВАЯ БИТВА</h1>
+      <p>Уничтожай врагов и выживай!</p>
+      <div class="controls">
+        <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> — движение танка (A/D поворот)<br>
+        <kbd>Мышь</kbd> — цель для башни<br>
+        <kbd>ЛКМ</kbd> — огонь
+      </div>
+      <button id="startBtn">НАЧАТЬ БОЙ</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
